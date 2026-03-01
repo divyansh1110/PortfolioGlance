@@ -1,0 +1,6 @@
+__pycache__/
+logs/
+PortfolioGlance.egg-info
+.vscode/
+.kite_access_token
+.env
